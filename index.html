@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Arpit Mathur, Windows security engineer</title>
+<meta name="claude:search" content="Portfolio website of Arpit Mathur, a software engineer working on Windows security and driver development. It shows experience, projects, skills, education and awards, split into user mode and kernel mode.">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f6fb;--ink:#12213a;--mute:#4c5b75;--line:#c5d0e3;--accent:#1f4fd8;--deep:#16235c;--deepink:#eef2ff;--deepmute:#b4c0ea;--signal:#ffc247;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1424;--ink:#e6ecf8;--mute:#9dabc6;--line:#2b3a59;--accent:#8fadff;--deep:#1b2763;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1424;--ink:#e6ecf8;--mute:#9dabc6;--line:#2b3a59;--accent:#8fadff;--deep:#1b2763;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+.w{max-width:960px;margin:auto;padding:0 24px}
+h1,h2,h3{font-family:"IBM Plex Sans Condensed","IBM Plex Sans",sans-serif;font-weight:600;line-height:1.1;margin:0}
+h1{font-size:clamp(3rem,11vw,6.5rem)}h2{font-size:2rem;margin-bottom:24px}h3{font-size:1.3rem}
+a{color:var(--accent)}a:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:20px;padding-top:20px}
+header{padding:64px 0 56px}header p{max-width:58ch;font-size:1.2rem}
+.btn{display:inline-block;background:var(--accent);color:var(--bg);padding:10px 20px;border-radius:4px;text-decoration:none;font-weight:500;margin-right:16px}
+section{padding:56px 0}
+.row{display:grid;grid-template-columns:200px 1fr;gap:24px;border-top:1px solid var(--line);padding:24px 0}
+.row p,.row ul{margin:0}.m{color:var(--mute)}li{margin-bottom:6px}ul{padding-left:20px}
+@media(max-width:640px){.row{grid-template-columns:1fr;gap:8px}}
+.kernel{background:var(--deep);color:var(--deepink);border-top:6px solid var(--signal)}
+.kernel a{color:var(--signal)}.kernel .row{border-color:#4050a0}.kernel .m{color:var(--deepmute)}
+footer{padding:48px 0;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<div class="w">
+<nav><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<header>
+<h1>Arpit Mathur</h1>
+<p>I’m a software engineer at Quick Heal, building Windows security from user-mode applications down to kernel drivers. My focus is ransomware detection, tamper protection and product stability.</p>
+<a class="btn" href="mailto:amarpitmathur13@gmail.com">Email me</a><a href="#experience">See my work</a>
+</header>
+
+<section id="experience">
+<h2>In user mode</h2>
+<div class="row"><p class="m">Software Engineer<br>Quick Heal, Jan 2024 to present</p>
+<ul><li>Delivered features and fixes that improved real-time ransomware detection.</li>
+<li>Enabled two antivirus products to co-exist, with one Windows service managing backup, restore and telemetry.</li>
+<li>Fixed service tampering issues and customer escalations, and customised the update module.</li>
+<li>Migrated multiple projects from SVN to Git.</li>
+<li>Analysed ransomware statically and dynamically, and reviewed detection telemetry daily.</li></ul></div>
+<div class="row"><p class="m">Intern<br>Quick Heal, Jan 2023 to Jan 2024</p>
+<ul><li>Built user-mode applications and kernel drivers in C and C++.</li>
+<li>Researched advanced port scan detection and built a proof of concept.</li>
+<li>Helped test and build IPv6 blocking against ransomware on shared drives.</li></ul></div>
+</section>
+</div>
+
+<section class="kernel">
+<div class="w">
+<h2>In kernel mode</h2>
+<div class="row"><h3>Ransomware protection</h3><p>Debugged and fixed a minifilter driver, cutting the false negative rate from 78.66% to 1.83%.</p></div>
+<div class="row"><h3>Detection research</h3><p>Developed a technique for local and shared drives with a 100% true positive rate.</p></div>
+<div class="row"><h3>Stability</h3><p>Resolved third-party conflicts in the sandbox minifilter that froze systems, and closed a gap where whitelisted processes bypassed protection.</p></div>
+<div class="row"><h3>Monitoring and tamper defence</h3><p>Built proofs of concept for full API monitoring (XDR) and antivirus file tamper protection, and improved bait file logic.</p></div>
+</div>
+</section>
+
+<div class="w">
+<section id="projects">
+<h2>Projects</h2>
+<div class="row"><div><h3>StealthProc</h3><p class="m">C, C++, WDM</p></div><p>A Windows kernel driver with a companion service and client, demonstrating process hiding through EPROCESS manipulation. Intended for education and security research only.</p></div>
+<div class="row"><div><h3>Crypt-Einstein</h3><p class="m">JavaScript, Node.js, Express</p></div><p>A web app that encrypts and decrypts text in real time, can brute-force ciphertext without a key, and documents each cipher.</p></div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="row"><h3>Languages</h3><p>C, C++, Python, JavaScript</p></div>
+<div class="row"><h3>Windows</h3><p>Windows internals and kernel, minifilter and WFP drivers, WDM, KMDF, UMDF, WDK, WinDbg, multithreading</p></div>
+<div class="row"><h3>Security and networking</h3><p>IDS/IPS, firewalls, computer networks, Wireshark, Nmap</p></div>
+<div class="row"><h3>Foundations and tools</h3><p>Operating systems, data structures, algorithms, databases, Git, SVN, Jira, Confluence, GitHub Copilot, Agile</p></div>
+</section>
+
+<section>
+<h2>Education and awards</h2>
+<div class="row"><p class="m">2019 to 2023</p><p>B.Tech in Computer Science and Engineering (Cyber Security and Forensics, with IBM), GLA University, Mathura. CPI 8.02/10.</p></div>
+<div class="row"><p class="m">Excellence award</p><p>For delivering multiple proofs of concept on tight timelines and adding new detection mechanisms.</p></div>
+<div class="row"><p class="m">Spot award</p><p>For critical customer fixes and timely delivery of new features.</p></div>
+<div class="row"><p class="m">Ideathon finalist</p><p>Quick Heal Ideathon, competing against more than 250 teams.</p></div>
+</section>
+
+<footer id="contact">
+<h2>Get in touch</h2>
+<p><a href="mailto:amarpitmathur13@gmail.com">amarpitmathur13@gmail.com</a></p>
+</footer>
+</div>
+</body>
+</html>
